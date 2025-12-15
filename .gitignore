@@ -1,0 +1,41 @@
+# OpenRA Mod Development
+# IDE and Editor files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+bin/
+obj/
+*.dll
+*.pdb
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Archive files (unless needed)
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# OpenRA specific
+OpenRAModSDK/
+*.oramod
+
+# User specific
+user.yaml
+settings.yaml
+
